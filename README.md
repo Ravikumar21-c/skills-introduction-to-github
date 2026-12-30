@@ -1,7 +1,7 @@
 **# GitHub Foundation Practice**
 
 **#About**
-Hello, I am Ravi. This repository is for learning Git and GitHub.
+-Hello, I am Ravi. This repository is for learning Git and GitHub.
 
 
 **#Topics** 
@@ -13,5 +13,5 @@ Hello, I am Ravi. This repository is for learning Git and GitHub.
 - Git Actions
 
 **#Goal**
-Prepare for GitHub Foundation certification.
+-Prepare for GitHub Foundation certification.
 

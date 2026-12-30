@@ -15,3 +15,11 @@
 **#Goal**
 - Prepare for GitHub Foundation certification.
 
+
+**# My Learning Goals**
+
+- Understand Git and GitHub.
+- Learn branching and merging.
+- Create and review pull requests.
+- Understand GitHub Actions.
+- Prepare for GitHub Foundations certification.
